@@ -5,8 +5,9 @@ Scripts/
 pyvenv.cfg
 venv/
 .venv/
+share/
 
-# Python cache
+# Python caches
 __pycache__/
 *.pyc
 
